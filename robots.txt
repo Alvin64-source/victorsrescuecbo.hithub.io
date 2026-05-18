@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://victorsrescuecbo.github.io/sitemap.xml
